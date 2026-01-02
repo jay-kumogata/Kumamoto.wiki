@@ -637,8 +637,8 @@ NPBも[台湾🇹🇼シリーズ](https://x.com/MLB/status/1998838285854966228)
 
 なお，山本由伸君のイラスト（下掲）は，内部の調査で生成AIを利用していることが判明しました．
 
-<img src="https://pbs.twimg.com/grok-img-share/1984375500115230725.jpg" width=240 />
-<img src="https://pbs.twimg.com/grok-img-share/1984375500475940865.jpg" width=240 />
+<img src="https://pbs.twimg.com/grok-img-share/1984375500115230725.jpg" width=200 />
+<img src="https://pbs.twimg.com/grok-img-share/1984375500475940865.jpg" width=200 />
 
 ### 2025-12-13
 
