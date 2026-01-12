@@ -19,8 +19,8 @@
 
 ### 2026-01-12
 
-過去に無理やりRetroGamesに入れていたものを，Kumamotoに移動しました．
+過去に無理やりRetroGamesに入れていたデモ(Ball/Mandelbrot/Sheep)を，Kumamotoの方に移動しました．
 一般的な話として，品質を高くするために，品質が低いものを消せばいいわけです．
-RetroGamesの品質を高くするために，品質が低いものを，Kumamotoに移動させます．
+品質が低いものを，Kumamotoに移動させたので，RetroGamesの品質が少し高くなったかもしれません．
 
 以上
