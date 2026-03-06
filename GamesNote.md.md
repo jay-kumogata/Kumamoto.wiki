@@ -14,6 +14,7 @@
 - [ゲーム雑記2023](GamesNote2023.md)
 - [ゲーム雑記2024](GamesNote2024.md)
 - [ゲーム雑記2025](GamesNote2025.md)
+- [ゲーム雑記2026](GamesNote2026.md)
 
 以上
 
