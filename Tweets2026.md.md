@@ -168,4 +168,8 @@ nothing ventured, nothing gained.
 
 ほぼ100%で，[失笑](https://x.com/NatureDigest/status/2035347456402313465)でしょ．
 
+### 2026-03-24
+
+昔カイロに泊まった時，どんなホテルか心配したけど，比較的豪華なホテルで安心した[記憶](https://x.com/viewsoff/status/2036141656295043450)．
+
 以上
