@@ -43,4 +43,8 @@ bleem!の想い出としては，NYCのタワーレコードで売ってたの�
 [choplifter](https://x.com/exQUIZitely/status/2036793724420907344)
 が動いてるのをみて，凄い心を奪われた記憶．凄い滑らかな動きだった．
 
+### 2026-04-05
+
+[🙋](https://x.com/brockpierson/status/2040507444846350460)．
+
 以上
