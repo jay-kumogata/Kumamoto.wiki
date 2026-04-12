@@ -47,4 +47,9 @@ bleem!の想い出としては，NYCのタワーレコードで売ってたの�
 
 [🙋](https://x.com/brockpierson/status/2040507444846350460)．
 
+### 2026-04-11
+
+中古でContinue vol.58を購入．なぜか新品でシュリンクを外すのが忍びなく，読めてない．
+remake machine.
+
 以上
