@@ -34,4 +34,9 @@ RetroGamesに分類していたデモのうち，レトロ要素がないデモ(
 
 <img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/venus/screenshots/venus01.png" width=192 />
 
+### 2026-05-12
+
+Pyxel界隈の方々は，RPGを作りがちです．「幼少時に遊んだゲームを作りたい」の法則で，40代位の人がボリュームゾーンなんだろうと思います．
+僕達は，ギリギリブラックオニキス位です．RPGは，リメイクでは遊んだのですが．
+
 以上
