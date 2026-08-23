@@ -191,8 +191,7 @@ _その通りです！エンジン、言語、IDEはすべてまったく新し�
 ### 2026-08-10
 
 パルワールド空港．
-[Crazy Newton/クレイジー・ニュートン (Nec Pc-6001, 1982, Computer Land Hokkaido/Naoto Shinada/Fumiya Matsui) ロックフューリー]
-(https://www.youtube.com/watch?v=e5pr6ElCLtE)．
+[Crazy Newton/クレイジー・ニュートン (Nec Pc-6001, 1982, Computer Land Hokkaido/Naoto Shinada/Fumiya Matsui) ロックフューリー](https://www.youtube.com/watch?v=e5pr6ElCLtE)．
 
 ### 2026-08-16
 
