@@ -79,4 +79,8 @@ Pyxel界隈の方々は，RPGを作りがちです．「幼少時に遊んだゲ
 
 <img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/jellyfish/screenshots/jellyfish01.gif" width=400 />
 
+### 2026-09-23
+
+[リンク](https://kitao.github.io/pyxel/web/launcher/?run=jay-kumogata.Kumamoto.pyxel.jellyfish.jellyfish)🔗から動かせます．
+
 以上
