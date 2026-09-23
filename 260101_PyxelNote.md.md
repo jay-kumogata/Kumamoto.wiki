@@ -75,12 +75,13 @@ Pyxel界隈の方々は，RPGを作りがちです．「幼少時に遊んだゲ
 去年位から気になってた「[#つぶやきProcessing](https://x.com/yuruyurau/status/2093710258120331463)」の生き物シリーズ（仮称）を，Pythonに移してみることにしました．
 移植は，Grok君にお願いしました．
 同じ絵は表示できましたが，数式の意味は理解していません．
-なお，題名は，「クラゲ（jellyfish）」にしました．
+題名は，「クラゲ（jellyfish）」にしました．
 
 <img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/jellyfish/screenshots/jellyfish01.gif" width=400 />
 
 ### 2026-09-23
 
 [リンク](https://kitao.github.io/pyxel/web/launcher/?run=jay-kumogata.Kumamoto.pyxel.jellyfish.jellyfish)🔗から動かせます．
+なお，FractalArts（リポジトリ）の方が，渋滞中のこともあり，生き物シリーズ（仮称）は，Kumamoto（リポジトリ）に入れていくことにします．
 
 以上
