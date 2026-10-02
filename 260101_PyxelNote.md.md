@@ -84,13 +84,7 @@ Pyxel界隈の方々は，RPGを作りがちです．「幼少時に遊んだゲ
 [リンク](https://kitao.github.io/pyxel/web/launcher/?run=jay-kumogata.Kumamoto.pyxel.jellyfish.jellyfish)🔗から動かせます．
 なお，FractalArts（リポジトリ）の方が，渋滞中のこともあり，生き物シリーズ（仮称）は，Kumamoto（リポジトリ）に入れていくことにします．
 
-### 2026-09-29
-
-世界中で古いコードが，AIで新しいコードに変換されていきます．
-それ自体には，あんまり意味ないかもしれないけど，なんか嬉しいです．
-とか言って，最近は，processingをpythonにして遊んでたりします．
-
-### 2026-09-30
+### 2026-09-27
 
 去年位から気になってた#つぶやきProcessing」の[生き物シリーズ（仮称）](https://x.com/yuruyurau/status/2091203263811199186)を，Pythonに移してみることにしました．
 移植は，Grok君にお願いしました．
@@ -98,5 +92,15 @@ Pyxel界隈の方々は，RPGを作りがちです．「幼少時に遊んだゲ
 題名は，「逢瀬（rendezvous）」にしました．
 
 <img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/rendezvous/screenshots/rendezvous01.gif" width=400 />
+
+### 2026-09-29
+
+世界中で古いコードが，AIで新しいコードに変換されていきます．
+それ自体には，あんまり意味ないかもしれないけど，なんか嬉しいです．
+とか言って，最近は，processingをpythonにして遊んでたりします．
+
+### 2026-10-02
+
+[リンク](https://kitao.github.io/pyxel/web/launcher/?run=jay-kumogata.Kumamoto.pyxel.rendezvous.rendezvous)🔗から動かせます．
 
 以上
