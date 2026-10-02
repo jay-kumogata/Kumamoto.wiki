@@ -72,7 +72,7 @@ Pyxel界隈の方々は，RPGを作りがちです．「幼少時に遊んだゲ
 
 ### 2026-09-22
 
-去年位から気になってた「[#つぶやきProcessing](https://x.com/yuruyurau/status/2093710258120331463)」の生き物シリーズ（仮称）を，Pythonに移してみることにしました．
+去年位から気になってた「#つぶやきProcessing」の[生き物シリーズ（仮称）](https://x.com/yuruyurau/status/2093710258120331463)を，Pythonに移してみることにしました．
 移植は，Grok君にお願いしました．
 同じ絵は表示できましたが，数式の意味は理解していません．
 題名は，「クラゲ（jellyfish）」にしました．
@@ -89,5 +89,14 @@ Pyxel界隈の方々は，RPGを作りがちです．「幼少時に遊んだゲ
 世界中で古いコードが，AIで新しいコードに変換されていきます．
 それ自体には，あんまり意味ないかもしれないけど，なんか嬉しいです．
 とか言って，最近は，processingをpythonにして遊んでたりします．
+
+### 2026-09-30
+
+去年位から気になってた#つぶやきProcessing」の[生き物シリーズ（仮称）](https://x.com/yuruyurau/status/2091203263811199186)を，Pythonに移してみることにしました．
+移植は，Grok君にお願いしました．
+同じ絵は表示できましたが，数式の意味は理解していません．
+題名は，「逢瀬（rendezvous）」にしました．
+
+<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/rendezvous/screenshots/rendezvous01.gif" width=400 />
 
 以上
