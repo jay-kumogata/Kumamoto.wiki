@@ -15,7 +15,7 @@
 
 ただ単に水星を表示するだけのデモを作りました．
 
-<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/mercury/screenshots/mercury01.png" width=192 />
+<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/mercury/screenshots/mercury01.png" width=384 />
 
 ### 2026-01-12
 
@@ -32,7 +32,7 @@ RetroGamesに分類していたデモのうち，レトロ要素がないデモ(
 
 ただ単に金星を表示するだけのデモを作りました．
 
-<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/venus/screenshots/venus01.png" width=192 />
+<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/venus/screenshots/venus01.png" width=384 />
 
 ### 2026-03-06
 
@@ -64,7 +64,7 @@ Pyxel界隈の方々は，RPGを作りがちです．「幼少時に遊んだゲ
 金星を表示するデモを作りました．元画像として，「[Radar Observations of Venus](https://science.nasa.gov/image-detail/amf-ed32cd82-638b-4693-867b-d0574d769e54/)」を利用しました．
 [リンク](https://kitao.github.io/pyxel/web/launcher/?run=jay-kumogata.Kumamoto.pyxel.venus.venus)から動かせます．
 
-<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/venus/screenshots/venus01.png" width=192 />
+<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/venus/screenshots/venus01.png" width=384 />
 
 ### 2026-09-21
 
@@ -106,5 +106,11 @@ Pyxel界隈の方々は，RPGを作りがちです．「幼少時に遊んだゲ
 ### 2026-10-02
 
 [リンク](https://kitao.github.io/pyxel/web/launcher/?run=jay-kumogata.Kumamoto.pyxel.rendezvous.rendezvous)🔗から動かせます．
+
+### 2026-11-15
+
+今日は雨で寒いので，家で静かに過ごしました．Pyxel 3Dがリリースされていたので，Grok君にお願いして，シューティングゲームのおもちゃを作ってもらいました．キャラクタは，ゼビウス風とのことです．[リンク](https://kitao.dev/pyxel/launcher/?run=jay-kumogata.Kumamoto.pyxel.shooter.shooter)から遊べます．
+
+<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/shooter/screenshots/shooter01.gif" width=480 />
 
 以上
