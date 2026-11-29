@@ -107,11 +107,4 @@ Pyxel界隈の方々は，RPGを作りがちです．「幼少時に遊んだゲ
 
 [リンク](https://kitao.github.io/pyxel/web/launcher/?run=jay-kumogata.Kumamoto.pyxel.rendezvous.rendezvous)🔗から動かせます．
 
-### 2026-11-15
-
-今日は雨で寒いので，家で静かに過ごしました．Pyxel 3Dがリリースされていたので，Grok君にお願いして，シューティングゲームのおもちゃを作ってもらいました．
-キャラクタは，ゼビウス風とのことです．[リンク](https://kitao.dev/pyxel/launcher/?run=jay-kumogata.Kumamoto.pyxel.shooter.shooter)から遊べます．
-
-<img src="https://github.com/jay-kumogata/Kumamoto/blob/main/pyxel/shooter/screenshots/shooter01.gif" width=320 />
-
 以上
